@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Management App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Task Management</h1>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Enter Task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search Task..." onkeyup="searchTask()">
+
+    <ul id="taskList"></ul>
+
+    <div class="summary">
+        <p>Total : <span id="total">0</span></p>
+        <p>Completed : <span id="completed">0</span></p>
+        <p>Pending : <span id="pending">0</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
